@@ -1,0 +1,31 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments (Agar aap future mein use karo)
+venv/
+env/
+.venv/
+ENV/
+
+# VS Code settings (Aapke local editor ki settings)
+.vscode/
+.idea/
+
+# Database files (Agar aap SQLite use karte ho)
+*.db
+*.sqlite3
+
+# Environment variables (Secret keys, passwords)
+.env
+
+# OS generated files (Mac aur Windows ke liye)
+.DS_Store
+Thumbs.db
+
+
+
+
+
+p.py
